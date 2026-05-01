@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "738115939671",
+    "project_id": "smartfizz",
+    "storage_bucket": "smartfizz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:738115939671:android:f1168bf98e5a0619f7a212",
+        "android_client_info": {
+          "package_name": "smart.fizz2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxnTuaJlKnKsPNf5Y2CKqOHd253pintPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
